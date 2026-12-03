@@ -1,0 +1,426 @@
+{
+  "status": "success",
+  "meeting_id": "demo-english-logistics",
+  "filename": "meeting-1-english.mp3",
+  "transcription": {
+    "language": "English",
+    "segments": [
+      {
+        "start": 0.15,
+        "end": 0.75,
+        "text": "Good morning,"
+      },
+      {
+        "start": 0.8,
+        "end": 8.45,
+        "text": "colleagues! Today we will discuss the status of the new logistics project. The first item is the delivery of equipment to the Almaty warehouse."
+      },
+      {
+        "start": 9.0,
+        "end": 11.85,
+        "text": "Nurlan Askaruly, what is the current status of the equipment?"
+      },
+      {
+        "start": 12.25,
+        "end": 19.3,
+        "text": "Most of the equipment has been delivered, but the documents from two suppliers have not arrived yet."
+      },
+      {
+        "start": 19.95,
+        "end": 20.3,
+        "text": "Good."
+      },
+      {
+        "start": 20.65,
+        "end": 21.4,
+        "text": "Nurlan Askaruly,"
+      },
+      {
+        "start": 21.7,
+        "end": 23.65,
+        "text": "please contact the two suppliers by Friday"
+      },
+      {
+        "start": 23.9,
+        "end": 25.5,
+        "text": "and collect the missing documents."
+      },
+      {
+        "start": 26.07,
+        "end": 28.67,
+        "text": "Understood. I will collect the documents by Friday"
+      },
+      {
+        "start": 28.87,
+        "end": 30.27,
+        "text": "and send you the results."
+      },
+      {
+        "start": 30.87,
+        "end": 32.82,
+        "text": "The next item is the information system."
+      },
+      {
+        "start": 33.17,
+        "end": 34.07,
+        "text": "Daniyar Yermekuly,"
+      },
+      {
+        "start": 34.27,
+        "end": 35.77,
+        "text": "how far along is the system testing?"
+      },
+      {
+        "start": 36.67,
+        "end": 42.42,
+        "text": "We have tested the main functions, but there are several problems with the warehouse staff accounts."
+      },
+      {
+        "start": 43.32,
+        "end": 49.02,
+        "text": "Then please check all the accounts by Monday and prepare a report on the problems you find."
+      },
+      {
+        "start": 50.02,
+        "end": 51.82,
+        "text": "OK, it will be ready by Monday."
+      },
+      {
+        "start": 52.53,
+        "end": 54.53,
+        "text": "I have one safety issue."
+      },
+      {
+        "start": 54.88,
+        "end": 58.73,
+        "text": "The fire safety instructions for the new warehouse have not been fully updated."
+      },
+      {
+        "start": 59.13,
+        "end": 60.98,
+        "text": "Marat Bolatuly, please take this on."
+      },
+      {
+        "start": 61.28,
+        "end": 64.53,
+        "text": "Prepare the new safety instructions by next Wednesday."
+      },
+      {
+        "start": 65.53,
+        "end": 67.88,
+        "text": "Accepted. I will prepare them together with the safety department."
+      },
+      {
+        "start": 68.58,
+        "end": 69.33,
+        "text": "One more thing,"
+      },
+      {
+        "start": 69.68,
+        "end": 74.93,
+        "text": "Daniyar Yermekuly, we need to organise training for the warehouse staff on using the new system."
+      },
+      {
+        "start": 75.63,
+        "end": 76.23,
+        "text": "Understood."
+      },
+      {
+        "start": 76.48,
+        "end": 78.68,
+        "text": "I will organise the training for the staff."
+      },
+      {
+        "start": 79.0,
+        "end": 79.6,
+        "text": "Good."
+      },
+      {
+        "start": 79.8,
+        "end": 87.3,
+        "text": "We will set the exact deadline for this task later. So, to sum up: Nurlan collects the supplier documents by Friday,"
+      },
+      {
+        "start": 87.8,
+        "end": 91.5,
+        "text": "Daniyar checks the accounts and prepares a report by Monday,"
+      },
+      {
+        "start": 91.95,
+        "end": 101.95,
+        "text": "Marat prepares the safety instructions by next Wednesday, and Daniyar also organises the staff training, but its exact deadline has not been set yet."
+      },
+      {
+        "start": 102.2,
+        "end": 102.7,
+        "text": "Thank you,"
+      },
+      {
+        "start": 103.05,
+        "end": 103.85,
+        "text": "the meeting is closed."
+      }
+    ],
+    "full_text": "Good morning, colleagues! Today we will discuss the status of the new logistics project. The first item is the delivery of equipment to the Almaty warehouse. Nurlan Askaruly, what is the current status of the equipment? Most of the equipment has been delivered, but the documents from two suppliers have not arrived yet. Good. Nurlan Askaruly, please contact the two suppliers by Friday and collect the missing documents. Understood. I will collect the documents by Friday and send you the results. The next item is the information system. Daniyar Yermekuly, how far along is the system testing? We have tested the main functions, but there are several problems with the warehouse staff accounts. Then please check all the accounts by Monday and prepare a report on the problems you find. OK, it will be ready by Monday. I have one safety issue. The fire safety instructions for the new warehouse have not been fully updated. Marat Bolatuly, please take this on. Prepare the new safety instructions by next Wednesday. Accepted. I will prepare them together with the safety department. One more thing, Daniyar Yermekuly, we need to organise training for the warehouse staff on using the new system. Understood. I will organise the training for the staff. Good. We will set the exact deadline for this task later. So, to sum up: Nurlan collects the supplier documents by Friday, Daniyar checks the accounts and prepares a report by Monday, Marat prepares the safety instructions by next Wednesday, and Daniyar also organises the staff training, but its exact deadline has not been set yet. Thank you, the meeting is closed."
+  },
+  "diarization": {
+    "full_text": "Good morning, colleagues! Today we will discuss the status of the new logistics project. The first item is the delivery of equipment to the Almaty warehouse. Nurlan Askaruly, what is the current status of the equipment? Most of the equipment has been delivered, but the documents from two suppliers have not arrived yet. Good. Nurlan Askaruly, please contact the two suppliers by Friday and collect the missing documents. Understood. I will collect the documents by Friday and send you the results. The next item is the information system. Daniyar Yermekuly, how far along is the system testing? We have tested the main functions, but there are several problems with the warehouse staff accounts. Then please check all the accounts by Monday and prepare a report on the problems you find. OK, it will be ready by Monday. I have one safety issue. The fire safety instructions for the new warehouse have not been fully updated. Marat Bolatuly, please take this on. Prepare the new safety instructions by next Wednesday. Accepted. I will prepare them together with the safety department. One more thing, Daniyar Yermekuly, we need to organise training for the warehouse staff on using the new system. Understood. I will organise the training for the staff. Good. We will set the exact deadline for this task later. So, to sum up: Nurlan collects the supplier documents by Friday, Daniyar checks the accounts and prepares a report by Monday, Marat prepares the safety instructions by next Wednesday, and Daniyar also organises the staff training, but its exact deadline has not been set yet. Thank you, the meeting is closed.",
+    "segments": [
+      {
+        "speaker": "A",
+        "start": 0.15,
+        "end": 0.75,
+        "text": "Good morning,"
+      },
+      {
+        "speaker": "A",
+        "start": 0.8,
+        "end": 8.45,
+        "text": "colleagues! Today we will discuss the status of the new logistics project. The first item is the delivery of equipment to the Almaty warehouse."
+      },
+      {
+        "speaker": "A",
+        "start": 9.0,
+        "end": 11.85,
+        "text": "Nurlan Askaruly, what is the current status of the equipment?"
+      },
+      {
+        "speaker": "B",
+        "start": 12.25,
+        "end": 19.3,
+        "text": "Most of the equipment has been delivered, but the documents from two suppliers have not arrived yet."
+      },
+      {
+        "speaker": "A",
+        "start": 19.95,
+        "end": 20.3,
+        "text": "Good."
+      },
+      {
+        "speaker": "A",
+        "start": 20.65,
+        "end": 21.4,
+        "text": "Nurlan Askaruly,"
+      },
+      {
+        "speaker": "A",
+        "start": 21.7,
+        "end": 23.65,
+        "text": "please contact the two suppliers by Friday"
+      },
+      {
+        "speaker": "A",
+        "start": 23.9,
+        "end": 25.5,
+        "text": "and collect the missing documents."
+      },
+      {
+        "speaker": "B",
+        "start": 26.07,
+        "end": 28.67,
+        "text": "Understood. I will collect the documents by Friday"
+      },
+      {
+        "speaker": "B",
+        "start": 28.87,
+        "end": 30.27,
+        "text": "and send you the results."
+      },
+      {
+        "speaker": "A",
+        "start": 30.87,
+        "end": 32.82,
+        "text": "The next item is the information system."
+      },
+      {
+        "speaker": "A",
+        "start": 33.17,
+        "end": 34.07,
+        "text": "Daniyar Yermekuly,"
+      },
+      {
+        "speaker": "A",
+        "start": 34.27,
+        "end": 35.77,
+        "text": "how far along is the system testing?"
+      },
+      {
+        "speaker": "B",
+        "start": 36.67,
+        "end": 42.42,
+        "text": "We have tested the main functions, but there are several problems with the warehouse staff accounts."
+      },
+      {
+        "speaker": "A",
+        "start": 43.32,
+        "end": 49.02,
+        "text": "Then please check all the accounts by Monday and prepare a report on the problems you find."
+      },
+      {
+        "speaker": "B",
+        "start": 50.02,
+        "end": 51.82,
+        "text": "OK, it will be ready by Monday."
+      },
+      {
+        "speaker": "B",
+        "start": 52.53,
+        "end": 54.53,
+        "text": "I have one safety issue."
+      },
+      {
+        "speaker": "B",
+        "start": 54.88,
+        "end": 58.73,
+        "text": "The fire safety instructions for the new warehouse have not been fully updated."
+      },
+      {
+        "speaker": "A",
+        "start": 59.13,
+        "end": 60.98,
+        "text": "Marat Bolatuly, please take this on."
+      },
+      {
+        "speaker": "A",
+        "start": 61.28,
+        "end": 64.53,
+        "text": "Prepare the new safety instructions by next Wednesday."
+      },
+      {
+        "speaker": "B",
+        "start": 65.53,
+        "end": 67.88,
+        "text": "Accepted. I will prepare them together with the safety department."
+      },
+      {
+        "speaker": "A",
+        "start": 68.58,
+        "end": 69.33,
+        "text": "One more thing,"
+      },
+      {
+        "speaker": "A",
+        "start": 69.68,
+        "end": 74.93,
+        "text": "Daniyar Yermekuly, we need to organise training for the warehouse staff on using the new system."
+      },
+      {
+        "speaker": "B",
+        "start": 75.63,
+        "end": 76.23,
+        "text": "Understood."
+      },
+      {
+        "speaker": "B",
+        "start": 76.48,
+        "end": 78.68,
+        "text": "I will organise the training for the staff."
+      },
+      {
+        "speaker": "A",
+        "start": 79.0,
+        "end": 79.6,
+        "text": "Good."
+      },
+      {
+        "speaker": "A",
+        "start": 79.8,
+        "end": 87.3,
+        "text": "We will set the exact deadline for this task later. So, to sum up: Nurlan collects the supplier documents by Friday,"
+      },
+      {
+        "speaker": "A",
+        "start": 87.8,
+        "end": 91.5,
+        "text": "Daniyar checks the accounts and prepares a report by Monday,"
+      },
+      {
+        "speaker": "A",
+        "start": 91.95,
+        "end": 101.95,
+        "text": "Marat prepares the safety instructions by next Wednesday, and Daniyar also organises the staff training, but its exact deadline has not been set yet."
+      },
+      {
+        "speaker": "A",
+        "start": 102.2,
+        "end": 102.7,
+        "text": "Thank you,"
+      },
+      {
+        "speaker": "A",
+        "start": 103.05,
+        "end": 103.85,
+        "text": "the meeting is closed."
+      }
+    ]
+  },
+  "summary": "The meeting reviewed the status of the new logistics project. Most of the equipment for the Almaty warehouse has been delivered, but documents from two suppliers are still missing. Testing of the information system covers the main functions, but there are problems with the warehouse staff accounts. The fire safety instructions for the new warehouse have not been fully updated. Training for the warehouse staff on the new system is needed, and its deadline will be set later. Each issue was assigned an owner, and deadlines were agreed for three of the four tasks.",
+  "addressee_timeline": {
+    "SEG_002": "Nurlan Askaruly",
+    "SEG_005": "Nurlan Askaruly",
+    "SEG_011": "Daniyar Yermekuly",
+    "SEG_018": "Marat Bolatuly",
+    "SEG_022": "Daniyar Yermekuly"
+  },
+  "action_items": [
+    {
+      "task": "Contact the two suppliers and collect the missing documents, then send the results.",
+      "owner": "Nurlan Askaruly",
+      "deadline": "by Friday",
+      "evidence_segment_ids": [
+        "SEG_005",
+        "SEG_006",
+        "SEG_007",
+        "SEG_008",
+        "SEG_009"
+      ],
+      "evidence": "SEG_005 A: Nurlan Askaruly,\nSEG_006 A: please contact the two suppliers by Friday\nSEG_007 A: and collect the missing documents.\nSEG_008 B: Understood. I will collect the documents by Friday\nSEG_009 B: and send you the results."
+    },
+    {
+      "task": "Check all warehouse staff accounts and prepare a report on the problems found.",
+      "owner": "Daniyar Yermekuly",
+      "deadline": "by Monday",
+      "evidence_segment_ids": [
+        "SEG_014",
+        "SEG_015"
+      ],
+      "evidence": "SEG_014 A: Then please check all the accounts by Monday and prepare a report on the problems you find.\nSEG_015 B: OK, it will be ready by Monday."
+    },
+    {
+      "task": "Prepare the new fire safety instructions for the new warehouse, together with the safety department.",
+      "owner": "Marat Bolatuly",
+      "deadline": "by next Wednesday",
+      "evidence_segment_ids": [
+        "SEG_018",
+        "SEG_019",
+        "SEG_020"
+      ],
+      "evidence": "SEG_018 A: Marat Bolatuly, please take this on.\nSEG_019 A: Prepare the new safety instructions by next Wednesday.\nSEG_020 B: Accepted. I will prepare them together with the safety department."
+    },
+    {
+      "task": "Organise training for the warehouse staff on using the new system.",
+      "owner": "Daniyar Yermekuly",
+      "deadline": null,
+      "evidence_segment_ids": [
+        "SEG_022",
+        "SEG_023",
+        "SEG_024"
+      ],
+      "evidence": "SEG_022 A: Daniyar Yermekuly, we need to organise training for the warehouse staff on using the new system.\nSEG_023 B: Understood.\nSEG_024 B: I will organise the training for the staff."
+    }
+  ],
+  "action_validation": {
+    "valid": true,
+    "issues": [],
+    "resolution": {
+      "valid": true,
+      "errors": [],
+      "candidates": 4,
+      "decisions": 4
+    }
+  },
+  "exports": {
+    "docx": "/demo/meeting-demo-minutes.docx",
+    "pdf": "/demo/meeting-demo-minutes.pdf"
+  }
+}

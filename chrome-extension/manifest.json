@@ -1,0 +1,31 @@
+{
+  "manifest_version": 3,
+  "name": "MeetingAI — Automated Meeting Minutes",
+  "short_name": "MeetingAI",
+  "version": "1.0.0",
+  "description": "Record any meeting tab (Google Meet, Zoom web, Teams…) and turn it into a summary, action items and PDF/DOCX minutes.",
+  "minimum_chrome_version": "116",
+  "action": {
+    "default_title": "MeetingAI",
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "32": "icons/icon32.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    }
+  },
+  "icons": {
+    "16": "icons/icon16.png",
+    "32": "icons/icon32.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "background": {
+    "service_worker": "background.js",
+    "type": "module"
+  },
+  "permissions": ["tabCapture", "offscreen", "storage", "activeTab"],
+  "host_permissions": ["http://127.0.0.1/*", "http://localhost/*"],
+  "optional_host_permissions": ["http://*/*", "https://*/*"]
+}

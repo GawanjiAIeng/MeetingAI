@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>MeetingAI — Allow microphone</title>
+    <link rel="icon" href="icons/icon32.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="shared/styles.css" />
+  </head>
+  <body>
+    <div class="pageGlow" aria-hidden="true"></div>
+    <main class="permissionPage">
+      <section class="card permissionCard">
+        <img class="logoMark" src="icons/logo.svg" width="56" height="56" alt="" />
+        <h1>Allow your microphone</h1>
+        <p>
+          MeetingAI records the meeting tab <strong>and</strong> your own voice. Chrome needs your
+          permission once so the extension can use the microphone.
+        </p>
+        <button id="allowBtn" class="pill pillGradient" type="button">Allow microphone</button>
+        <div id="result" class="alert" hidden></div>
+      </section>
+    </main>
+    <script type="module" src="permission.js"></script>
+  </body>
+</html>

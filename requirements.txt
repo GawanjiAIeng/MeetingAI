@@ -1,0 +1,19 @@
+# Web API
+fastapi
+uvicorn[standard]
+python-multipart
+python-dotenv
+
+# AI services
+groq
+openai
+
+# Speaker diarization (local)
+pyannote.audio
+torch
+soundfile
+numpy
+
+# Minutes export
+python-docx
+reportlab

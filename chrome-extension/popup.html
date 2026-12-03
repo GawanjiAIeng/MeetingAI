@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>MeetingAI</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&family=JetBrains+Mono:wght@500&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="shared/styles.css" />
+  </head>
+  <body class="popup extBody">
+    <header class="glass popHeader">
+      <div class="brand">
+        <img class="logoMark" src="icons/logo.svg" width="32" height="32" alt="" />
+        <div>
+          <strong>MeetingAI</strong>
+          <span>Meeting minutes</span>
+        </div>
+      </div>
+      <div class="headerRight">
+        <span id="status" class="statusPill small"><span class="statusDot"></span><span id="statusText">Checking</span></span>
+        <button id="settingsBtn" class="iconBtn" type="button" title="Settings" aria-label="Settings">⚙</button>
+      </div>
+    </header>
+
+    <!-- Settings -->
+    <section id="settingsPanel" class="glass card settingsPanel" hidden>
+      <label for="backendUrl">Backend URL</label>
+      <input id="backendUrl" class="input" type="url" spellcheck="false" placeholder="http://127.0.0.1:8000" />
+      <div class="btnRow">
+        <button id="testBtn" class="btn btnSm" type="button">Test</button>
+        <button id="saveBtn" class="btn btnSm btnPrimary" type="button">Save</button>
+      </div>
+      <p id="settingsMsg" class="settingsMsg muted"></p>
+    </section>
+
+    <!-- Idle: ready to record -->
+    <section id="idleView" class="glass card" hidden>
+      <div class="cardTitle">
+        <span class="eyebrow">Record this tab</span>
+        <span class="tag">Tab audio</span>
+      </div>
+      <div class="tabRow">
+        <img id="tabIcon" alt="" hidden />
+        <span id="tabIconFallback" class="favFallback"></span>
+        <div>
+          <strong id="tabTitle">Current tab</strong>
+          <span id="tabHost"></span>
+        </div>
+      </div>
+      <label class="switchRow">
+        <span>
+          Include my microphone
+          <small>Captures your own voice too</small>
+        </span>
+        <span class="switch">
+          <input id="micToggle" type="checkbox" />
+          <span></span>
+        </span>
+      </label>
+      <div id="idleAlert" class="alert alertError" hidden></div>
+      <button id="startBtn" class="btn btnPrimary btnBlock" type="button">
+        <span class="recIcon"></span> Start recording
+      </button>
+      <p class="hint">Works with Google Meet, Zoom web, Teams &amp; more.</p>
+    </section>
+
+    <!-- Recording -->
+    <section id="recordingView" class="glass card" hidden>
+      <div class="recordZone recording">
+        <div class="recordTop">
+          <span class="recState on"><i></i> Recording</span>
+          <span id="timer" class="timer mono">00:00</span>
+        </div>
+        <div class="fakeBars" aria-hidden="true">
+          <span></span><span></span><span></span><span></span><span></span><span></span>
+          <span></span><span></span><span></span><span></span><span></span><span></span>
+          <span></span><span></span><span></span><span></span><span></span><span></span>
+          <span></span><span></span><span></span><span></span><span></span><span></span>
+        </div>
+        <p id="recordingFor" class="recordingFor"></p>
+      </div>
+      <div id="micWarning" class="alert alertError" style="margin-top: 12px" hidden></div>
+      <div class="btnRow">
+        <button id="discardBtn" class="btn" type="button">Discard</button>
+        <button id="stopBtn" class="btn btnPrimary" type="button">
+          <span class="squareIcon"></span> Stop &amp; analyze
+        </button>
+      </div>
+      <p class="hint">You can close this popup — recording continues.</p>
+    </section>
+
+    <!-- Uploading / analyzing -->
+    <section id="processingView" class="glass card" hidden>
+      <ol class="stepper">
+        <li class="done"><span>✓</span>Record</li>
+        <li id="stepUpload"><span>2</span>Upload</li>
+        <li id="stepAnalyze"><span>3</span>Analyze</li>
+      </ol>
+      <div class="progressNote" role="status">
+        <span class="spinner"></span>
+        <span id="processingText">Uploading recording…</span>
+      </div>
+      <p class="hint">This can take a few minutes. You can close this popup.</p>
+    </section>
+
+    <!-- Error -->
+    <section id="errorView" class="glass card" hidden>
+      <div class="cardTitle"><span class="eyebrow">Something went wrong</span></div>
+      <div id="errorText" class="alert alertError"></div>
+      <div class="btnRow">
+        <button id="dismissBtn" class="btn" type="button">Dismiss</button>
+        <button id="retryBtn" class="btn btnPrimary" type="button" hidden>Retry analysis</button>
+      </div>
+    </section>
+
+    <!-- Latest meeting -->
+    <section id="lastView" class="glass card" hidden>
+      <div class="cardTitle">
+        <span class="eyebrow" id="lastEyebrow">Latest meeting</span>
+        <span id="lastCount" class="countBadge"></span>
+      </div>
+      <h2 id="lastTitle" class="lastTitle"></h2>
+      <p id="lastMeta" class="lastMeta"></p>
+      <ul id="lastActions" class="miniActions"></ul>
+      <div class="btnRow" id="lastButtons">
+        <button id="openReportBtn" class="btn btnPrimary btnSm" type="button">Open report</button>
+      </div>
+      <button id="newRecordingBtn" class="btn btnSm btnBlock" type="button" style="margin-top: 10px" hidden>
+        <span class="recIcon"></span> New recording
+      </button>
+    </section>
+
+    <footer class="popFooter">
+      <button id="uploadFileBtn" class="btn btnSm" type="button">Analyze a file</button>
+      <button id="allMeetingsBtn" class="btn btnSm" type="button">All meetings</button>
+    </footer>
+
+    <script type="module" src="popup.js"></script>
+  </body>
+</html>

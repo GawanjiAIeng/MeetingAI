@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>MeetingAI — Meeting report</title>
+    <link rel="icon" href="icons/icon32.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&family=JetBrains+Mono:wght@500&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="shared/styles.css" />
+  </head>
+  <body>
+    <div class="page">
+      <div class="pageGlow" aria-hidden="true"></div>
+
+      <header class="topbar">
+        <div class="brand">
+          <img class="logoMark" src="icons/logo.svg" width="38" height="38" alt="" />
+          <div>
+            <strong>MeetingAI</strong>
+            <span>Meeting reports</span>
+          </div>
+        </div>
+        <span id="status" class="statusPill"><span class="statusDot"></span><span id="statusText">Checking…</span></span>
+      </header>
+
+      <div class="shell reportShell">
+        <aside class="sidebar">
+          <section class="card" id="upload">
+            <h3 class="cardLabel">Analyze a file</h3>
+            <label id="dropZone" class="dropZone">
+              <span id="dropIcon" class="dropIcon"></span>
+              <strong id="dropTitle">Drop a recording here</strong>
+              <span id="dropSub" class="muted small">MP3 · MP4 · WAV · M4A · WEBM</span>
+              <input id="fileInput" type="file" accept=".mp3,.mp4,.wav,.m4a,.webm" hidden />
+            </label>
+            <button id="analyzeBtn" class="pill pillGradient block" type="button" disabled>Analyze meeting</button>
+            <div id="uploadProgress" class="progressNote" role="status" hidden>
+              <span class="spinner"></span>
+              Transcribing and extracting actions. This can take a few minutes.
+            </div>
+            <div id="uploadError" class="alert alertError" hidden></div>
+          </section>
+
+          <section class="card">
+            <div class="cardHead">
+              <h3 class="cardLabel">Recent meetings</h3>
+              <button id="clearBtn" class="btn btnSm btnGhost" type="button">Clear</button>
+            </div>
+            <ul id="historyList" class="historyList"></ul>
+            <p id="historyEmpty" class="muted small" hidden>No meetings yet.</p>
+          </section>
+        </aside>
+
+        <main class="reportMain">
+          <section id="results"></section>
+          <section id="emptyReport" class="card emptyReport" hidden>
+            <h2>No meeting selected</h2>
+            <p class="muted">Record a meeting tab from the toolbar popup, or analyze a recording on the left.</p>
+          </section>
+        </main>
+      </div>
+    </div>
+
+    <script type="module" src="report.js"></script>
+  </body>
+</html>
