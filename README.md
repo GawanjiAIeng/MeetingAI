@@ -1,8 +1,8 @@
-# MeetingAI — Automated Meeting Minutes
+# MeetingAI
 
-Turn a meeting recording into a speaker-labeled transcript, a clear summary, and an organized list of action items. MeetingAI combines a React web app, a FastAPI service, AI-powered transcription and analysis, and an optional Chrome extension for recording browser meetings.
+MeetingAI turns meeting audio into a speaker-labeled transcript, a summary, and action items with owners and deadlines. Upload a recording or capture audio in the browser, then review the results and export the minutes as PDF or Word.
 
-> **Privacy note:** Meeting audio is sent to Groq for transcription. Speaker diarization runs locally with pyannote, while the configured AI services process meeting content to produce summaries and action items. Only analyze recordings you are authorized to process, and make sure participants have given any consent required in your location or organization.
+[Try the demo](#try-the-demo) · [Quick start](#quick-start) · [Architecture](#architecture) · [Chrome extension](#chrome-extension-optional) · [API](#api-overview)
 
 ## What you can do
 
@@ -13,26 +13,42 @@ Turn a meeting recording into a speaker-labeled transcript, a clear summary, and
 - Review analysis progress and download minutes as PDF or DOCX.
 - Work with multilingual meetings, including English, Russian, and Kazakh content.
 
-## How it works
+## Try the demo
 
-```text
-Recording
-   │
-   ├── Groq Whisper ───────────────> Timestamped transcription
-   │
-   └── Local pyannote pipeline ────> Speaker diarization
-                    │
-                    ▼
-             Meeting analysis
-              ├─ Summary
-              ├─ Action items, owners, deadlines
-              └─ Transcript with speaker labels
-                    │
-                    ▼
-                 PDF / DOCX
+Clone the repository, start the frontend, and select **Load demo** to explore a bundled meeting report. The demo runs with Node.js and npm alone. You can also open the sample minutes directly. [Sample PDF](frontend/public/demo/meeting-demo-minutes.pdf) · [Sample Word document](frontend/public/demo/meeting-demo-minutes.docx)
+
+```sh
+git clone https://github.com/GawanjiAIeng/MeetingAI.git
+cd MeetingAI
+cd frontend
+npm ci
+npm run dev
 ```
 
-The React app communicates with the FastAPI backend through Vite's `/api` development proxy. The browser extension talks to the local backend directly.
+## Architecture
+
+```mermaid
+flowchart TD
+    web["React web app · upload or record"] -->|Vite /api proxy| api["FastAPI · local analysis jobs"]
+    chrome["Chrome extension · tab audio and optional mic"] -->|Direct API calls| api
+    api --> audio["Audio decoding · FFmpeg for browser formats"]
+    audio --> whisper["Groq Whisper · timestamped text"]
+    audio --> speakers["Local pyannote · speaker intervals"]
+    whisper --> align["Align transcript segments with speaker intervals"]
+    speakers --> align
+    align --> summary["Groq · meeting summary"]
+    align --> actions["Groq · action extraction with transcript evidence"]
+    align --> report["Meeting report"]
+    summary --> report
+    actions --> report
+    report --> exports["PDF and DOCX exports"]
+```
+
+Whisper transcription and local speaker diarization run in parallel. The API aligns the two outputs using timestamps, then sends the speaker-labeled transcript to the summarization and action extraction stages. The web app polls the API for job progress and displays the finished report.
+
+### Where meeting data goes
+
+Groq receives audio for transcription and transcript content for analysis. Speaker diarization runs locally after the model is available. The backend writes generated documents to `exports/` and stores uploaded live recordings in `data/live-recordings/`. Process recordings you have permission to use.
 
 ## Tech stack
 
@@ -57,7 +73,12 @@ The diarization model runs on the CPU by default and uses CUDA automatically whe
 
 ## Quick start
 
-### 1. Configure credentials
+### 1. Clone and configure
+
+```sh
+git clone https://github.com/GawanjiAIeng/MeetingAI.git
+cd MeetingAI
+```
 
 Create a `.env` file in the project root:
 
@@ -183,6 +204,34 @@ requirements.txt     Python dependencies
 run.py               Starts backend and frontend together
 ```
 
+## Development checks
+
+Run the offline backend regression tests from the repository root with the Python environment activated. Use a placeholder key and run each file in its own Python process because some suites replace imported modules with stubs.
+
+**PowerShell**
+
+```powershell
+$env:GROQ_API_KEY = 'offline-test'
+foreach ($test in Get-ChildItem tests -Filter 'test_*.py') {
+    python -m unittest discover -s tests -p $test.Name -v
+    if ($LASTEXITCODE -ne 0) { break }
+}
+```
+
+**Bash**
+
+```bash
+for test in tests/test_*.py; do
+    GROQ_API_KEY=offline-test python -m unittest discover -s tests -p "$(basename "$test")" -v || break
+done
+```
+
+Build the frontend from the repository root.
+
+```sh
+npm --prefix frontend run build
+```
+
 ## Troubleshooting
 
 - **Backend reports a missing API key:** confirm `.env` is in the project root and contains `GROQ_API_KEY` and `HF_TOKEN`.
@@ -194,4 +243,4 @@ run.py               Starts backend and frontend together
 
 ## License
 
-No license file is included yet. All rights reserved unless the repository owner adds a license that states otherwise.
+No license file is included.
